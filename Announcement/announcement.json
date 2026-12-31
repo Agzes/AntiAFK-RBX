@@ -1,11 +1,22 @@
 ﻿{
     "enabled": true,
     "notify": true,
-    "icon": "\uE789",
-    "iconColor": "#4cc2ff",
-    "title": "AntiAFK-RBX v4 is out!",
-    "description": "Updated UI, Simple Mode, Macros, Instance Manager & more.",
+    "icon": "\uE735",
+    "iconColor": "#ffd166",
+    "title": "Happy New Year 2027!",
+    "description": "Thanks for using AntiAFK-RBX! Good luck in 2027.",
     "announcements": [
+        {
+            "id": "new-year-2027",
+            "enabled": true,
+            "notify": true,
+            "notifyOnce": true,
+            "expiresAt": "2027-01-07",
+            "icon": "\uE735",
+            "iconColor": "#ffd166",
+            "title": "Happy New Year 2027!",
+            "description": "Thanks for using AntiAFK-RBX! Good luck in 2027."
+        },
         {
             "id": "enjoy-v4.1.0",
             "enabled": true,
